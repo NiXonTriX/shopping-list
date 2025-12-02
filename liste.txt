@@ -7,3 +7,4 @@ Kaffee
 Semmerl
 Milch
 Cola
+Pizza

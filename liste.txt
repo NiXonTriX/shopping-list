@@ -9,3 +9,4 @@ Semmerl
 Milch
 Cola
 Pizza
+Sprite
